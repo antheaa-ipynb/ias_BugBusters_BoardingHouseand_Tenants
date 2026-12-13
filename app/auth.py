@@ -32,6 +32,8 @@ def hash_password(plain: str, rounds: int = BCRYPT_ROUNDS) -> str:
     encoded = plain.encode("utf-8")
     if len(plain) < 12 or len(encoded) > 72:
         raise ValueError("Password must be 12 characters or more and at most 72 bytes.")
+    if not any(c.isupper() for c in plain) or not any(c.isdigit() for c in plain):
+        raise ValueError("Password must include at least one uppercase letter and one number.")
     return bcrypt.hashpw(encoded, bcrypt.gensalt(rounds=rounds)).decode("ascii")
 
 
