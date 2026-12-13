@@ -24,26 +24,17 @@ Ownership and engineering responsibilities below are traced directly to the mile
 
 ## 2. Git Commit & Pull Request Evidence
 
-*Note: Theres an issue at first repository so w
 
-| Date | Branch / PR | Commit Hash | Author | Commit / Merge Summary | Key Files |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Dec 11, 2026 | `main` | `d2f6de5` | `@antheaa-ipynb` | `Initial commit` | Repository scaffolding |
-| Dec 11, 2026 | `main` | `d4386aa` | `@antheaa-ipynb` | `ADD crypto, web, and auth modules` | `app/crypto.py`, `app/web.py`, `app/auth.py`, `.gitignore` |
-| Dec 12, 2026 | `member3-tests` | `6970959` | `@9teah1` | `Add authorization tests` | `security/`, `tests/` |
-| Dec 12, 2026 | PR `#1` -> `main` | `ad2c72b` | `@9teah1` | `Merge pull request #1 from antheaa-ipynb/member3-tests` | `security/`, `tests/` |
-| Dec 13, 2026 | `feat/ias-portal-updates` | `14cff0f` | `@antheaa-ipynb` | `feat:updates` | `app/audit.py`, `app/auth.py`, `app/db.py`, `app/main.py`, `app/rbac.py`, `app/services.py` |
-| Dec 13, 2026 | PR `#2` -> `main` | `b74d1ca` | `@lacatangui-max` | `Merge pull request #2 from antheaa-ipynb/feat/ias-portal-updates` | `app/` security & RBAC modules |
-| Dec 13, 2026 | `docs/security-documentation` (PR `#3`) | *(Pending merge)* | `@antheaa-ipynb` / `@lacatangui-max` | `docs: add security design, threat model, dev log, and compliance reports` | `docs/` (8 Markdown reports) |
-
-
+| Branch / PR | Commit Hash | Author | Commit / Merge Summary | Key Files |
+| :--- | :--- | :--- | :--- | :--- |
+| `main` | `d2f6de5` | `@antheaa-ipynb` | `Initial commit` | Repository scaffolding |
+| `main` | `d4386aa` | `@antheaa-ipynb` | `ADD crypto, web, and auth modules` | `app/crypto.py`, `app/web.py`, `app/auth.py`, `.gitignore` |
+| `member3-tests` | `6970959` | `@9teah1` | `Add authorization tests` | `security/`, `tests/` |
+| PR `#1` -> `main` | `ad2c72b` | `@9teah1` | `pull request #1 ` | `security/`, `tests/` |
+| `feat/ias-portal-updates` | `14cff0f` | `@antheaa-ipynb` | `feat:updates` | `app/audit.py`, `app/auth.py`, `app/db.py`, `app/main.py`, `app/rbac.py`, `app/services.py` |
+| PR `#2` -> `main` | `b74d1ca` | `@lacatangui-max` | `pull request #2 ` | `app/` security & RBAC modules |
+| `docs/security-documentation` | `a070f07` | `@antheaa-ipynb` | `docs: add 8 docs` | `docs/` (8 Markdown reports) |
+| PR `#3` -> `main` | `a4a863e` | `@antheaa-ipynb` | `pull request` | `docs/` (8 Markdown reports) |
+| `feat/database-schema-seed` | `e9c59b3`, `2e50839` | `@antheaa-ipynb` | `feat(database)` & `feat(setup): add database schema, demo seed script, env.example, and requirements` | `database/schema.sql`, `database/seed_demo.py`, `env.example`, `requirements.txt` |
+| PR `#4` -> `main` | `4f0e9d8` | `@antheaa-ipynb` | `pull request #4 ` | `database/`, `env.example`, `requirements.txt` |
 ---
-
-## 3. AI Tool Usage Disclosure 
-
-In accordance with CS 319 academic integrity and transparency guidelines, the team discloses all uses of generative AI tools during the development of this project:
-
-* **AI Tools Used:** Google Gemini (web assistant)
-* **Scope & Purpose of Use:**
-
-  1. **Documentation Formatting:** Helped to format Markdown and assist how to do it
